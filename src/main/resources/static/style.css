@@ -1,0 +1,59 @@
+/*RESET*/
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background-color: #7a9f85;
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #1f2d24;
+  padding: 40px 20px;
+}
+
+/* H1/H2 */
+h1 {
+  font-size: 2.2rem;
+  text-align: center;
+  color: #fff;
+  margin-bottom: 30px;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.25);
+}
+
+h2 {
+  font-size: 1.4rem;
+  color: #eafff0;
+  margin: 25px 0 10px;
+  border-bottom: 2px solid #ffffff55;
+  padding-bottom: 5px;
+}
+
+/* LISTA */
+ul {
+  list-style: none;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+li {
+  background-color: #ffffff;
+  color: #2c3e30;
+  padding: 12px 18px;
+  margin-bottom: 8px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+  transition: box-shadow 0.15s ease;
+}
+
+/* La transition hace que los cambios de "transform" y "box-shadow"
+   no sean instantaneos, sino que se animen suavemente en 0.15s.
+   Sin esto, al pasar el mouse el <li> saltaria de golpe a su nueva
+   posicion/sombra; con "ease" la animacion arranca y termina de forma
+   progresiva (no a velocidad constante), dando un efecto mas natural. */
+li:hover {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}

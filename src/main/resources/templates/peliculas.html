@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="/style.css">
+    <title>Peliculas</title>
+</head>
+<body>
+    <h1>Lista de Peliculas</h1>
+    <ul th:each="pelicula:${peliculas}">
+        <li th:text="${pelicula.getTitulo()}"></li>
+        <li th:text="${pelicula.getClasificacion()}"></li>
+    </ul>
+
+</body>
+</html>
